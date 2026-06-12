@@ -1,3 +1,4 @@
+"""Forms for user registration, article creation, newsletters, and publishers."""
 from django import forms
 from .models import Article, Newsletter, CustomUser, Publisher
 from django.contrib.auth.forms import UserCreationForm
