@@ -1,3 +1,4 @@
+"""API views for managing articles through the Django REST Framework."""
 from rest_framework import generics
 from rest_framework.permissions import IsAuthenticated
 
