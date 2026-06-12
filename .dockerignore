@@ -1,0 +1,9 @@
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+db.sqlite3
+docs/_build/doctrees/
