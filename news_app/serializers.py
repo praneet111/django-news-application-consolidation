@@ -1,3 +1,4 @@
+"""Serializers for converting news application models into API data."""
 from rest_framework import serializers
 from .models import Article
 
