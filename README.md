@@ -286,6 +286,13 @@ python manage.py test
 
 ---
 
+## Running with Docker
+
+Build the Docker image:
+
+```bash
+docker build -t django-news-app .
+
 ## Author
 
 Praneet Chiba
